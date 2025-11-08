@@ -1,0 +1,23 @@
+/* src/components/Desktop/StakingPage/StakeModal.css */
+
+/* Yeh CSS Range Slider ke thumb (circle) ko style karne ke liye hai */
+.range-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 4px solid #06B6D4; /* Cyan border */
+    margin-top: -8px; /* Slider ke track par a lane ke liye */
+  }
+  
+  .range-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 4px solid #06B6D4; /* Cyan border */
+  }
